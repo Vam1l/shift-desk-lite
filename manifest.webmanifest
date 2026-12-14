@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Shift Desk Lite",
-  "short_name": "Shift Desk",
+  "name": "ShiftPulse",
+  "short_name": "ShiftPulse",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -20,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Track. Document. Perform."
 }
