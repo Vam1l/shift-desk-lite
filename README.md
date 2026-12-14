@@ -60,3 +60,7 @@ Unified pace bar with expected-pace marker, contextual break controls, and goal-
 
 ### v9.9.0
 Flexible shift start, retrospective bulk or hourly task counts, previous breaks, and explicit unknown productivity. Bulk counts are not assigned to individual hours.
+
+
+### v9.9.2
+Discard the current unsaved shift from Shift Summary after confirmation, without affecting saved history.
