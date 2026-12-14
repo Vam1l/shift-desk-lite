@@ -1,2 +1,2 @@
-# shift-desk-lite
-Personal productivity and shift documentation tracker.
+# Shift Desk Lite v8
+Create a dedicated GitHub repository, upload these files to its root, then enable Pages in Settings > Pages > Deploy from a branch > main / (root). Open the resulting HTTPS URL in Safari, Share > Add to Home Screen. Open online once and reload before testing airplane mode. No patient data. Local records are device/browser-specific and do not migrate from local HTML files; export old records first. iOS may suspend timers in background; reopen to reconcile elapsed hours.
