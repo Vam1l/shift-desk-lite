@@ -73,3 +73,6 @@ Simplified late-start wizard, skip by default, compact live-only pacing.
 
 
 **v9.9.5:** Live pace uses actual shift start even when earlier task counts are skipped; tracked-only summary explicitly labeled.
+
+
+**v9.9.7:** Settings & Tools consolidates dashboard utilities and offers persistent System default, Day mode and Night mode appearance preferences.
