@@ -1,14 +1,16 @@
-# Shift Desk Lite
+# ShiftPulse
 
-**A lightweight, local-first productivity tracker for shift-based clinical workflows.**
+**Track. Document. Perform.**
 
-[Launch Shift Desk Lite](https://vam1l.github.io/shift-desk-lite/)
+A local-first productivity tracker for shift-based clinical workflows.
 
-![Version](https://img.shields.io/badge/version-8.0-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
+[Launch ShiftPulse](https://vam1l.github.io/shift-desk-lite/)
+
+![Version](https://img.shields.io/badge/version-9.6.2-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
 
 ## Overview
 
-Shift Desk Lite simplifies hourly productivity tracking and shift documentation through a focused, mobile-friendly interface. It is designed to minimize administrative overhead without integrating with clinical systems.
+ShiftPulse simplifies hourly productivity tracking and shift documentation through a focused, mobile-friendly interface. It is designed to minimize administrative overhead without integrating with clinical systems.
 
 ## Features
 
@@ -17,7 +19,9 @@ Shift Desk Lite simplifies hourly productivity tracking and shift documentation 
 - Single-action undo for accidental entries
 - Break timers and editable break history
 - Hourly productivity exception prompts and editable comments
-- Historical shift records and Excel-compatible CSV exports
+- Historical shift records, native Excel workbooks and CSV exports
+- Flexible shift start/end, live productivity pacing and performance summaries
+- Local backup, merge restore and confirmed shift deletion
 - Installable Progressive Web App with offline caching
 
 ## Getting started
@@ -38,4 +42,4 @@ Built with HTML, CSS and vanilla JavaScript, with a web app manifest and service
 
 ## Project status
 
-Version 8.0 · PWA edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
+Version 9.6.2 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
