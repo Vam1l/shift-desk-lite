@@ -1,3 +1,5 @@
+<p align="center"><img src="./shiftpulse-logo.svg" alt="ShiftPulse ECG logo" width="96"></p>
+
 # ShiftPulse
 
 **Track. Document. Perform.**
@@ -6,7 +8,7 @@ A local-first productivity tracker for shift-based clinical workflows.
 
 [Launch ShiftPulse](https://vam1l.github.io/shift-desk-lite/)
 
-![Version](https://img.shields.io/badge/version-9.6.2-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
+![Version](https://img.shields.io/badge/version-9.6.4-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
 
 ## Overview
 
@@ -42,4 +44,4 @@ Built with HTML, CSS and vanilla JavaScript, with a web app manifest and service
 
 ## Project status
 
-Version 9.6.2 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
+Version 9.6.4 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
