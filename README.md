@@ -8,7 +8,7 @@ A local-first productivity tracker for shift-based clinical workflows.
 
 [Launch ShiftPulse](https://vam1l.github.io/shift-desk-lite/)
 
-![Version](https://img.shields.io/badge/version-9.8.1-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
+![Version](https://img.shields.io/badge/version-9.8.2-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
 
 ## Overview
 
@@ -47,12 +47,12 @@ Built with HTML, CSS and vanilla JavaScript, with a web app manifest and service
 
 ## Project status
 
-Version 9.8.1 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
+Version 9.8.2 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
 
 
-### v9.8.1
+### v9.8.2
 Goal-first shift summary with weighted productivity per productive hour, hourly goals met, and compact scrolling ECG status indicators. Detailed metrics remain in exports.
 
 
-### v9.8.1
+### v9.8.2
 Unified pace bar with expected-pace marker, contextual break controls, and goal-first completed shift history cards. Existing detailed records and exports are preserved.
