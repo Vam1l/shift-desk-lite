@@ -6,9 +6,9 @@
 
 A local-first productivity tracker for shift-based clinical workflows.
 
-[Launch ShiftPulse](https://vam1l.github.io/shift-desk-lite/?v=9.9.4)
+[Launch ShiftPulse](https://vam1l.github.io/shift-desk-lite/?v=9.9.5)
 
-![Version](https://img.shields.io/badge/version-9.9.4-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
+![Version](https://img.shields.io/badge/version-9.9.5-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
 
 ## Overview
 
@@ -31,7 +31,7 @@ ShiftPulse simplifies hourly productivity tracking and shift documentation throu
 
 ## Getting started
 
-Open the [web application](https://vam1l.github.io/shift-desk-lite/?v=9.9.4) in your browser.
+Open the [web application](https://vam1l.github.io/shift-desk-lite/?v=9.9.5) in your browser.
 
 On iPhone, open the application in Safari, select **Share → Add to Home Screen**, and enable **Open as Web App** if offered. Launch online initially to allow offline assets to cache.
 
@@ -47,7 +47,7 @@ Built with HTML, CSS and vanilla JavaScript, with a web app manifest and service
 
 ## Project status
 
-Version 9.9.4 · Flexible shift initialization and discard controls. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
+Version 9.9.5 · Flexible shift initialization and discard controls. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
 
 
 ### v9.9.0
@@ -65,8 +65,11 @@ Flexible shift start, retrospective bulk or hourly task counts, previous breaks,
 ### v9.9.2
 Discard the current unsaved shift from Shift Summary after confirmation, without affecting saved history.
 
-### v9.9.4
+### v9.9.5
 Simplified late-start wizard, skip by default, compact live-only pacing.
 
 
-**v9.9.4:** Skipped earlier task counts no longer suppress tracked productivity; partial tracked hours are prorated and exports identify assessment scope.
+**v9.9.5:** Skipped earlier task counts no longer suppress tracked productivity; partial tracked hours are prorated and exports identify assessment scope.
+
+
+**v9.9.5:** Live pace uses actual shift start even when earlier task counts are skipped; tracked-only summary explicitly labeled.
