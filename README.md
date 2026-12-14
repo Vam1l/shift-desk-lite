@@ -8,7 +8,7 @@ A local-first productivity tracker for shift-based clinical workflows.
 
 [Launch ShiftPulse](https://vam1l.github.io/shift-desk-lite/)
 
-![Version](https://img.shields.io/badge/version-9.6.6-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
+![Version](https://img.shields.io/badge/version-9.6.7-08785e) ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS-284e78)
 
 ## Overview
 
@@ -22,6 +22,7 @@ ShiftPulse simplifies hourly productivity tracking and shift documentation throu
 - Break timers and editable break history
 - Animated ECG-inspired status indicators for active work, breaks, end-shift review and inactivity
 - Hourly productivity exception prompts and editable comments
+- Compact end-shift review dialog with structured performance metrics
 - Automatic dashboard reset after saving a completed shift, preserving shift history
 - Historical shift records, native Excel workbooks and CSV exports
 - Flexible shift start/end, live productivity pacing and performance summaries
@@ -46,4 +47,4 @@ Built with HTML, CSS and vanilla JavaScript, with a web app manifest and service
 
 ## Project status
 
-Version 9.6.6 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
+Version 9.6.7 · ShiftPulse branding edition. Intended as a personal productivity aid; not an official clinical documentation or employer reporting system. Browser and device compatibility should be verified before routine use.
